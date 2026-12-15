@@ -1,128 +1,54 @@
-# DSA210 – Individual Data Science Project
+# DSA210 — Individual Data Science Project
 
 **Student:** Eray Bahar  
-**Course:** DSA210 – Introduction to Data Science  
+**Course:** DSA210 — Introduction to Data Science  
 **University:** Sabancı University  
 **Academic Year:** 2026–2027
 
----
+> **Milestone 01 (15 December 2026):** Personal data acquisition, coverage audits, and preliminary data cleaning. **The final research topic is not yet selected.**
 
-## 1. Project Overview
+## Project approach
 
-**Project Title:** [To Be Determined]
+The aim is to investigate meaningful statistical patterns in **my own historical activity records**. The final work will emphasize originality, data acquisition, feature engineering, exploratory analysis, hypothesis testing, sensitivity checks, and a concise visual presentation rather than prediction models.
 
-This repository contains my individual data science project for DSA210 – Introduction to Data Science at Sabancı University.
+Initial audits were completed before choosing a final research question to reduce the risk of designing a project around incomplete data. Counts below are data-quality diagnostics, **not yet substantive research findings**.
 
-The project focuses on collecting, processing, exploring, and analyzing an original dataset to investigate meaningful patterns and relationships using statistical methods and data visualization.
+## Milestone 01 — data inventory
 
-The research will emphasize data acquisition, feature engineering, exploratory data analysis, hypothesis testing, and the interpretation of findings.
+| Source | Audited records | Current status |
+| --- | ---: | --- |
+| Google Search (My Activity) | 27,924 | Audited; primary window June 2025–November 2026 |
+| YouTube watch history | 23,546 | Audited; 17,524 distinct video IDs across all dates |
+| YouTube search history | 2,238 | Audited; historical search events present |
+| YouTube My Activity | 28,787 | Overlapping events: **do not add to dedicated YouTube histories** |
+| Credit-card statements | 366 transaction-like records | 11 PDFs; automated, provisional extraction |
+| Spotify | — | Extended streaming history requested |
+| Instagram | — | Export requested |
+| TikTok | — | Export requested |
 
-## 2. Research Questions
+- **517 days** with both Google Search and YouTube watch activity (June 2025–November 2026).
+- Bank data: **340 strict** rows, **356 inclusive** rows, and **16 uncertain** rows following an automated classification process.
+- Google Maps Timeline's Takeout export contained only a settings file; location visit history was **not confirmed**.
 
-The main research questions will be defined after evaluating the available data and selecting the final project topic.
+See [detailed data inventory](audits/2026-12-15_data_inventory.md), [aggregate audit JSON](audits/aggregate_results.json), and [methodological limitations](audits/methods_and_limitations.md).
 
-Potential analyses will focus on:
+## Reproducible processing code
 
-- Identifying meaningful patterns and trends.
-- Investigating relationships between different variables.
-- Comparing behaviors or distributions across relevant categories.
-- Testing statistical hypotheses.
-- Discovering unexpected patterns through exploratory analysis.
+The scripts in [scripts/](scripts/) provide the local historical-data audit pipeline. They operate on personally obtained exports and write local diagnostics or private intermediate files. Commands and workflow are documented in [scripts/README.md](scripts/README.md).
 
-## 3. Data Collection
+**No personal activity histories, individual transactions, bank PDFs, or account exports are stored in this repository.** The inputs remain local and private. Public artifacts contain only scripts, aggregated counts, and methodological documentation.
 
-The project will use data obtained from personal activities, digital platforms, devices, or other accessible sources.
+## Progress
 
-**Data sources:** [To Be Determined]
+- [x] Submit permanent GitHub repository URL.
+- [x] Acquire Google Takeout and historical card statements.
+- [x] Audit Search and YouTube record counts, metadata, and overlap.
+- [x] Extract bank transaction candidates and classify uncertainty automatically.
+- [x] Document a privacy-safe GitHub milestone.
+- [ ] Audit Spotify, Instagram, and TikTok when exports arrive.
+- [ ] Compare dataset coverage and select the final research question.
+- [ ] Engineer final analytical variables and hypotheses.
+- [ ] Perform EDA, statistical inference, and sensitivity analyses.
+- [ ] Publish visualizations and final report.
 
-The data collection process will be documented, including:
-
-- Data sources and acquisition methods.
-- Time period covered by the dataset.
-- Data formats and available attributes.
-- Data quality, completeness, and limitations.
-- Privacy and ethical considerations.
-
-## 4. Methodology
-
-The project will follow these main stages:
-
-### 4.1 Data Acquisition
-Collecting and organizing the original dataset from selected sources.
-
-### 4.2 Data Cleaning and Preprocessing
-Handling missing values, inconsistent formats, duplicate records, and other data quality issues.
-
-### 4.3 Feature Engineering
-Constructing meaningful variables and metrics from the collected data.
-
-### 4.4 Exploratory Data Analysis (EDA)
-Investigating distributions, trends, relationships, and potential anomalies using descriptive statistics and visualizations.
-
-### 4.5 Statistical Analysis
-Formulating hypotheses and applying appropriate statistical methods to evaluate relationships and differences.
-
-### 4.6 Results and Interpretation
-Presenting key findings, evaluating their significance, discussing limitations, and identifying potential directions for further investigation.
-
-## 5. Technologies and Tools
-
-The project is expected to use:
-
-- **Python** – Data processing and statistical analysis
-- **Pandas / NumPy** – Data manipulation and numerical operations
-- **Matplotlib / Seaborn** – Data visualization
-- **SciPy / Statsmodels** – Statistical analysis
-- **Jupyter Notebook** – Interactive analysis and documentation
-- **Git / GitHub** – Version control and project management
-
-Additional tools may be included depending on the selected data sources and research requirements.
-
-## 6. Repository Structure
-
-```text
-DSA210-Individual_Project-Eray_Bahar/
-│
-├── README.md
-├── data/
-│   └── README.md
-├── notebooks/
-├── src/
-├── figures/
-├── reports/
-└── requirements.txt
-```
-
-The directory structure may be updated as the project develops. Private or sensitive raw data will not be uploaded to the public repository.
-
-## 7. Project Progress
-
-- [ ] Finalize project topic
-- [ ] Define research questions
-- [ ] Identify and acquire datasets
-- [ ] Clean and preprocess data
-- [ ] Perform feature engineering
-- [ ] Conduct exploratory data analysis
-- [ ] Formulate and test hypotheses
-- [ ] Visualize and interpret findings
-- [ ] Complete final report and documentation
-
-## 8. Expected Outcomes
-
-The project aims to produce:
-
-- An original dataset with documented acquisition and preprocessing procedures.
-- A reproducible data analysis workflow.
-- Meaningful visualizations and statistical results.
-- Multiple findings addressing the selected research questions.
-- A final report discussing conclusions, limitations, and potential improvements.
-
-## 9. References
-
-Relevant academic papers, datasets, documentation, and other resources will be listed here as the project develops.
-
----
-
-**Author:** Eray Bahar  
-**Course:** DSA210 – Introduction to Data Science  
-**Institution:** Sabancı University
+**Course deadline:** 10 January 2027. Raw personal data will not be uploaded even when the repository is public.

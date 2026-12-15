@@ -1,0 +1,62 @@
+{
+  "milestone_date": "2026-12-15",
+  "status": "acquisition and automated data audit; research question not yet selected",
+  "main_analysis_window": {
+    "start": "2025-06-01",
+    "end": "2026-11-30"
+  },
+  "google": {
+    "google_search": {
+      "all_events": 27924,
+      "main_window_events": 27464,
+      "main_window_active_days": 522,
+      "records_with_query_parameter_all_dates": 15393
+    },
+    "youtube_my_activity": {
+      "all_events": 28787,
+      "main_window_events": 26278,
+      "main_window_active_days": 533,
+      "events_with_video_id_all_dates": 25668
+    },
+    "youtube_watch_history": {
+      "all_events": 23546,
+      "main_window_events": 23378,
+      "main_window_active_days": 528,
+      "events_with_video_id_all_dates": 23530,
+      "distinct_video_ids_all_dates": 17524,
+      "additional_view_events_of_repeated_ids": 6006
+    },
+    "youtube_search_history": {
+      "all_events": 2238,
+      "main_window_events": 2219,
+      "main_window_active_days": 467
+    },
+    "common_search_and_watch_active_days": 517,
+    "overlapping_youtube_video_ids_between_exports": 17506,
+    "shared_video_id_calendar_date_combinations": 23398,
+    "timeline_history": "no visit records confirmed in Takeout; settings file only"
+  },
+  "bank": {
+    "pdf_statements": 11,
+    "readable_pages": 34,
+    "dated_candidate_rows": 366,
+    "earliest_candidate_date": "2026-01-06",
+    "latest_candidate_date": "2026-11-29",
+    "unnormalized_description_count": 217,
+    "card_repayments": 10,
+    "installment_charges": 10,
+    "probable_credits": 3,
+    "purchase_classified_rows": 343,
+    "strict_rows": 340,
+    "inclusive_rows": 356,
+    "uncertain_rows": 16,
+    "potential_duplicate_groups": 6,
+    "verification_status": "provisional automated PDF text checks, not independently reconciled"
+  },
+  "pending": [
+    "Spotify extended streaming history",
+    "Instagram personal export",
+    "TikTok personal export"
+  ],
+  "privacy": "No raw personal records included."
+}

@@ -1,0 +1,44 @@
+# Personal account exports and archives
+Takeout/
+**/Takeout/
+BankStatements/
+**/BankStatements/
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# All private datasets and generated personal records
+data/raw/
+data/private/
+data/interim/
+**/_audit_private/
+**/validation_private/
+**/auto_final_private/
+**/_private_check_auto/
+**/_validator_test_private/
+*PRIVATE.csv
+*PRIVATE.json
+*private*.csv
+*private*.json
+*.db
+*.sqlite
+
+# Raw activity and scheduling records
+*watch-history*.html
+*search-history*.html
+*MyActivity*.html
+*.ics
+
+# Credentials and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
