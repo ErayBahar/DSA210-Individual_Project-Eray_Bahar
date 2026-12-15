@@ -5,13 +5,13 @@
 **University:** Sabancı University  
 **Academic Year:** 2026–2027
 
-> **Milestone 01 (15 December 2026):** Personal data acquisition, coverage audits, and preliminary data cleaning. **The final research topic is not yet selected.**
+> **Milestone 01 (15 December 2026):** Personal data acquisition, cross-platform coverage audits, and automated data-quality assessment.
 
 ## Project approach
 
-The aim is to investigate meaningful statistical patterns in **my own historical activity records**. The final work will emphasize originality, data acquisition, feature engineering, exploratory analysis, hypothesis testing, sensitivity checks, and a concise visual presentation rather than prediction models.
+This project investigates historical patterns in **my own digital activity and consumption records**. It emphasizes original data integration, feature engineering, exploratory analysis, statistical hypothesis testing, sensitivity checks, and clear visual presentation rather than prediction models.
 
-Initial audits were completed before choosing a final research question to reduce the risk of designing a project around incomplete data. Counts below are data-quality diagnostics, **not yet substantive research findings**.
+The first milestone establishes a reproducible evidence base: data coverage, usable fields, source overlap, and extraction uncertainty. The counts below are **data-quality diagnostics**, not claims about behavioral causes or effects.
 
 ## Milestone 01 — data inventory
 
@@ -46,7 +46,7 @@ The scripts in [scripts/](scripts/) provide the local historical-data audit pipe
 - [x] Extract bank transaction candidates and classify uncertainty automatically.
 - [x] Document a privacy-safe GitHub milestone.
 - [ ] Audit Spotify, Instagram, and TikTok when exports arrive.
-- [ ] Compare dataset coverage and select the final research question.
+- [ ] Evaluate cross-platform features and specify testable statistical hypotheses.
 - [ ] Engineer final analytical variables and hypotheses.
 - [ ] Perform EDA, statistical inference, and sensitivity analyses.
 - [ ] Publish visualizations and final report.

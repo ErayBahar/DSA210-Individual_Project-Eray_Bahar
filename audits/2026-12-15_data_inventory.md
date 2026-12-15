@@ -1,6 +1,6 @@
 # Data acquisition milestone — 15 December 2026
 
-The following figures are **aggregate outputs from local audit scripts**, not independently verified behavioral conclusions. The final research question remains undecided. All raw histories and bank statements remain local.
+The following figures are **aggregate outputs from local audit scripts**, not independently verified behavioral conclusions. This milestone documents historical data acquisition and quality assessment. All raw histories and bank statements remain local.
 
 ## Google Takeout
 
@@ -49,11 +49,11 @@ This is a **provisional automated classification**. The 340 strict rows are a co
 - Instagram account data — requested; awaiting arrival.
 - TikTok account data — requested; awaiting arrival.
 
-These sources will be inspected for actual record content, timestamps, overlap, and historical coverage before choosing the research topic.
+These sources will be inspected for actual record content, timestamps, overlap, and historical coverage to inform the statistical study design.
 
 ## Next milestone
 
 1. Audit incoming Spotify, Instagram and TikTok exports.
 2. Assess meaningful variables, missingness and cross-platform comparability.
-3. Select a coherent research question that enables multiple defensible statistical analyses.
+3. Specify coherent research questions and defensible statistical comparisons supported by the available features.
 4. Engineer final features, perform exploratory and inferential analyses, publish non-identifying results.
