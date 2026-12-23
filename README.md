@@ -7,6 +7,14 @@
 
 > **Milestone 01 (15 December 2026):** Personal data acquisition, cross-platform coverage audits, and automated data-quality assessment.
 
+## Selected project
+
+**The Anatomy of an Obsession: How Digital Interests Emerge, Intensify, Fade, and Return**
+
+The study examines recurring themes in personal Google Search and YouTube histories, measuring how topic-specific activity concentrates, subsides, and returns. “Obsession” is a narrative metaphor for recorded attention bursts, **not a clinical or psychological diagnosis**.
+
+The primary research questions concern burst concentration, recurrence, and cross-platform temporal patterns. The design is exploratory, with explicit null models and sensitivity checks. See [the research protocol](reports/research_protocol.md).
+
 ## Project approach
 
 This project investigates historical patterns in **my own digital activity and consumption records**. It emphasizes original data integration, feature engineering, exploratory analysis, statistical hypothesis testing, sensitivity checks, and clear visual presentation rather than prediction models.
@@ -42,6 +50,14 @@ Completed **23 December 2026**. Two further personal-data exports were audited w
 
 Read the [detailed Milestone 02 audit](audits/2026-12-23_spotify_instagram_audit.md), its [aggregate results](audits/spotify_instagram_aggregate_v2.json), and the local-only [Spotify/Instagram audit code](scripts/audit_spotify_instagram_v2.py).
 
+## Milestone 03 — selected research scope
+
+**Project:** The Anatomy of an Obsession: How Digital Interests Emerge, Intensify, Fade, and Return.
+
+The project now centers on text-bearing Google Search and dedicated YouTube watch histories. Initial feasibility and time-shuffled null comparisons identified candidate recurring activity bursts. Topic separation was weak, so the next step is testing alternative topic counts and burst thresholds before making final claims.
+
+See [the research protocol](reports/research_protocol.md) and the [local-only sensitivity script](scripts/dsa210_obsession_sensitivity_v3.py). Private searches, video titles, cluster labels, and individual topic timelines are never published.
+
 ## Reproducible processing code
 
 The scripts in [scripts/](scripts/) provide the local historical-data audit pipeline. They operate on personally obtained exports and write local diagnostics or private intermediate files. Commands and workflow are documented in [scripts/README.md](scripts/README.md).
@@ -55,8 +71,10 @@ The scripts in [scripts/](scripts/) provide the local historical-data audit pipe
 - [x] Audit Search and YouTube record counts, metadata, and overlap.
 - [x] Extract bank transaction candidates and classify uncertainty automatically.
 - [x] Document a privacy-safe GitHub milestone.
-- [ ] Audit Spotify, Instagram, and TikTok when exports arrive.
-- [ ] Evaluate cross-platform features and specify testable statistical hypotheses.
+- [x] Audit Spotify and Instagram exports.
+- [ ] Audit TikTok if the export arrives in time and contains relevant activity.
+- [x] Select research scope and exploratory research questions.
+- [ ] Validate topic-count, burst-threshold and lexical-coherence sensitivity.
 - [ ] Engineer final analytical variables and hypotheses.
 - [ ] Perform EDA, statistical inference, and sensitivity analyses.
 - [ ] Publish visualizations and final report.
