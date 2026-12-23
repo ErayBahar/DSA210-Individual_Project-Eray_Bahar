@@ -32,6 +32,16 @@ The first milestone establishes a reproducible evidence base: data coverage, usa
 
 See [detailed data inventory](audits/2026-12-15_data_inventory.md), [aggregate audit JSON](audits/aggregate_results.json), and [methodological limitations](audits/methods_and_limitations.md).
 
+## Milestone 02 — Spotify and Instagram coverage audit
+
+Completed **23 December 2026**. Two further personal-data exports were audited with local-only Python scripts.
+
+- **Spotify:** 3,588 dated listening records, 1,003 track IDs, 428 artist labels, and complete recorded duration/skip fields. About **94%** of events are concentrated in **October–December 2026**, so long-term listening conclusions require special caution.
+- **Instagram:** 4,744 candidate message records (4,731 dated), 166 likes, 44 saved-content records, 24 comments and 936 follower/following-related entries. Story-related records remain **candidate metadata**, not confirmed posted stories.
+- **Cross-platform comparability:** October–November 2026 is the strongest fully observed Spotify+Instagram overlap available from these audits. Google activity supports longer-term analysis; TikTok remains an optional incoming source.
+
+Read the [detailed Milestone 02 audit](audits/2026-12-23_spotify_instagram_audit.md), its [aggregate results](audits/spotify_instagram_aggregate_v2.json), and the local-only [Spotify/Instagram audit code](scripts/audit_spotify_instagram_v2.py).
+
 ## Reproducible processing code
 
 The scripts in [scripts/](scripts/) provide the local historical-data audit pipeline. They operate on personally obtained exports and write local diagnostics or private intermediate files. Commands and workflow are documented in [scripts/README.md](scripts/README.md).
